@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>수행평가 준비실</title>
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <nav class="navbar">
+      <div class="logo">수행평가 Check!</div>
+
+      <ul class="nav-menu">
+        <li><a href="#intro">소개</a></li>
+        <li><a href="#schedule">일정</a></li>
+        <li><a href="#subjects">과목별 안내</a></li>
+        
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="intro">
+      <div class="hero-text">
+        <p class="small-title">디미 학생 1학년을 위한 수행평가 관리 사이트</p>
+        <h1>수행평가, 이제 헷갈리지 말고 한눈에.</h1>
+        <p class="hero-desc">
+          과목별 수행평가 내용, 제출 날짜, 준비물을 정리해서
+          수행 전에 미리 준비할 수 있도록 도와주는 안내 사이트입니다.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#schedule" class="btn primary">마감일 보기</a>
+            <a href="#subjects" class="btn secondary">과목별 안내 보기</a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img src="images/dimigo.webp" alt="수행평가 준비 이미지" />
+      </div>
+    </section>
+
+    <section class="summary">
+      <div class="summary-card">
+        <span>진행 중</span>
+        <strong id="activeCount">0개</strong>
+      </div>
+
+      <div class="summary-card">
+        <span>가장 가까운 마감</span>
+        <strong id="nearestDeadline">-</strong>
+      </div>
+
+      <div class="summary-card">
+        <span>이번 달 수행평가</span>
+        <strong>4개</strong>
+      </div>
+    </section>
+
+    <section class="section" id="schedule">
+      <div class="section-title">
+        <p>Schedule</p>
+        <h2>수행평가 일정</h2>
+      </div>
+
+      <div class="filter-box">
+        <button class="filter-btn active" data-filter="all">전체</button>
+        <button class="filter-btn" data-filter="국어">국어</button>
+        <button class="filter-btn" data-filter="수학">수학</button>
+        <button class="filter-btn" data-filter="영어">영어</button>
+        <button class="filter-btn" data-filter="과학">과학</button>
+      </div>
+
+      <div class="schedule-list">
+        <article class="schedule-card" data-subject="국어">
+          <div class="date-box">
+            <span>05</span>
+            <strong>13</strong>
+          </div>
+
+          <div class="schedule-content">
+            <p class="subject korean">국어</p>
+            <h3>문학 작품 발표</h3>
+            <p>
+              선택한 문학 작품의 주제, 인물, 표현 방법을 정리하여
+              3분 발표를 진행합니다.
+            </p>
+            <ul>
+              <li>발표 자료 제출</li>
+              <li>발표 시간 3분 내외</li>
+              <li>작품 해석 포함</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="schedule-card" data-subject="수학">
+          <div class="date-box">
+            <span>05</span>
+            <strong>17</strong>
+          </div>
+
+          <div class="schedule-content">
+            <p class="subject math">수학</p>
+            <h3>함수 그래프 탐구 보고서</h3>
+            <p>
+              일상생활에서 볼 수 있는 함수 관계를 찾아 그래프와 함께
+              보고서로 정리합니다.
+            </p>
+            <ul>
+              <li>보고서 2쪽 이상</li>
+              <li>그래프 포함</li>
+              <li>탐구 과정 작성</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="schedule-card" data-subject="영어">
+          <div class="date-box">
+            <span>05</span>
+            <strong>21</strong>
+          </div>
+
+          <div class="schedule-content">
+            <p class="subject english">영어</p>
+            <h3>영어 자기소개 스피치</h3>
+            <p>
+              자신의 관심사, 장래희망, 학교생활을 주제로 영어 발표를
+              준비합니다.
+            </p>
+            <ul>
+              <li>영어 대본 작성</li>
+              <li>1분 30초 발표</li>
+              <li>발음과 전달력 평가</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="schedule-card" data-subject="과학">
+          <div class="date-box">
+            <span>05</span>
+            <strong>28</strong>
+          </div>
+
+          <div class="schedule-content">
+            <p class="subject science">과학</p>
+            <h3>과학 QUIZ 4차</h3>
+            <p>
+              수업시간에 배운 내용 기반 5점짜리 수행입니다
+            </p>
+            <ul>
+              <li>범위 - 프린트 9 ~ 12</li>
+              
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section bg-light" id="subjects">
+      <div class="section-title">
+        <p>Subjects</p>
+        <h2>과목별 수행평가 소개</h2>
+      </div>
+
+      <div class="subject-grid">
+        <article class="subject-card">
+          <img src="images/gook-uhs.jpg" alt="국어 이미지" />
+          <div>
+            <h3>국어</h3>
+            <p>
+              문학 작품을 깊이 있게 읽고 자신의 해석을 발표하는 활동입니다.
+              작품의 주제와 표현 방식을 정확히 정리하는 것이 중요합니다.
+            </p>
+          </div>
+        </article>
+
+        <article class="subject-card">
+          <img src="images/math.jpg" alt="수학 이미지" />
+          <div>
+            <h3>수학</h3>
+            <p>
+              배운 개념을 실제 상황에 적용해 보는 탐구 활동입니다.
+              그래프, 식, 설명이 서로 연결되도록 작성해야 합니다.
+            </p>
+          </div>
+        </article>
+
+        <article class="subject-card">
+          <img src="images/english.jpg" alt="영어 이미지" />
+          <div>
+            <h3>영어</h3>
+            <p>
+              자신의 생각을 영어로 정리하고 발표하는 활동입니다.
+              어려운 표현보다 정확하고 자연스럽게 말하는 것이 핵심입니다.
+            </p>
+          </div>
+        </article>
+
+        <article class="subject-card">
+          <img src="images/science.jpg" alt="과학 이미지" />
+          <div>
+            <h3>과학</h3>
+            <p>
+              실험 결과를 객관적으로 분석하고 보고서로 정리하는 활동입니다.
+              관찰 결과와 결론이 논리적으로 이어져야 합니다.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 수행평가 준비실 | 고등학교 1학년 수행평가 안내 사이트</p>
+  </footer>
+
+  <script src="Js/script.js"></script>
+</body>
+</html>
